@@ -1,0 +1,14 @@
+[2026-02-09 15:24:53] ======================================
+[2026-02-09 15:24:53] Starting backup process
+[2026-02-09 15:24:53] ======================================
+[2026-02-09 15:24:53] Creating backup: backup_20260209_152453.tar.gz
+[2026-02-09 15:24:53] ✓ Backup created successfully
+[2026-02-09 15:24:53] ✓ Backup size: 4.0K
+[2026-02-09 15:24:53] ✓ Location: /root/backups/backup_20260209_152453.tar.gz
+[2026-02-09 15:24:53] Cleaning old backups...
+[2026-02-09 15:24:53] ✓ Kept 1 most recent backups
+[2026-02-09 15:24:53] ======================================
+[2026-02-09 15:24:53] Backup completed successfully!
+[2026-02-09 15:24:53] ======================================
+[2026-02-09 15:24:53] Available backups:
+-rw-r--r-- 1 root root 539 Feb  9 15:24 /root/backups/backup_20260209_152453.tar.gz

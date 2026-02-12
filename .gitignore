@@ -1,0 +1,21 @@
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Large backup files (keep samples only)
+backups_archive/*.tar.gz
+!backups_archive/sample_backup.tar.gz
+
+# Log files
+*.log
+!backups_archive/sample_backup.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
